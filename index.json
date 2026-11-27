@@ -1,0 +1,49 @@
+{
+  "name": "Gaiablade's Jingle Pack",
+  "ngc": [
+    {
+      "game": "Animal Crossing",
+      "file": "jingles/ngc/Animal Crossing.ogg"
+    },
+    {
+      "game": "LEGO Star Wars: The Video Game",
+      "file": "jingles/ngc/Lego Star Wars - The Video Game.ogg"
+    },
+    {
+      "game": "Luigi's Mansion",
+      "file": "jingles/ngc/Luigi's Mansion.ogg"
+    },
+    {
+      "game": "Pac-Man World 2",
+      "file": "jingles/ngc/Pac-Man World 2.ogg"
+    },
+    {
+      "game": "Paper Mario: The Thousand Year Door",
+      "file": "jingles/ngc/Paper Mario - The Thousand Year Door.ogg"
+    },
+    {
+      "game": "Pikmin",
+      "file": "jingles/ngc/Pikmin.ogg"
+    },
+    {
+      "game": "Pikmin 2",
+      "file": "jingles/ngc/Pikmin 2.ogg"
+    },
+    {
+      "game": "Super Mario Sunshine",
+      "file": "jingles/ngc/Super Mario Sunshine.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Four Swords Adventures",
+      "file": "jingles/ngc/The Legend of Zelda - Four Swords Adventures.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: The Wind Waker",
+      "file": "jingles/ngc/The Legend of Zelda - The Wind Waker.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Twilight Princess",
+      "file": "jingles/ngc/The Legend of Zelda - Twilight Princess.ogg"
+    }
+  ]
+}

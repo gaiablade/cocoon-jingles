@@ -1,5 +1,58 @@
 {
   "name": "Gaiablade's Jingle Pack",
+  "gba": [
+    {
+      "game": "Classic NES Series: The Legend of Zelda",
+      "file": "jingles/gba/Classic NES Series - The Legend of Zelda.ogg"
+    },
+    {
+      "game": "Classic NES Series: Zelda II: The Adventure of Link",
+      "regex": "Classic NES Series: Zelda (II|2)(: The Adventure of Link)?",
+      "file": "jingles/gba/Classic NES Series - Zelda II.ogg"
+    },
+    {
+      "game": "Fire Emblem: The Sacred Stones",
+      "file": "jingles/gba/Fire Emblem - The Sacred Stones.ogg"
+    },
+    {
+      "game": "Golden Sun",
+      "regex": "Golden Sun(: The Broken Seal)?",
+      "file": "jingles/gba/Golden Sun.ogg"
+    },
+    {
+      "game": "Golden Sun: The Lost Age",
+      "regex": "Golden Sun((: The Lost Age)|( 2))",
+      "file": "jingles/gba/Golden Sun - The Lost Age.ogg"
+    },
+    {
+      "game": "Mario Party Advance",
+      "file": "jingles/gba/Mario Party Advance.ogg"
+    },
+    {
+      "game": "Super Mario Advance",
+      "regex": "Super Mario Advance(: Super Mario Bros. 2)?",
+      "file": "jingles/gba/Super Mario Advance.ogg"
+    },
+    {
+      "game": "Super Mario Advance 4: Super Mario Bros. 3",
+      "regex": "Super Mario Advance 4(: Super Mario Bros. 3)?",
+      "file": "jingles/gba/Super Mario Advance 4 - Super Mario Bros 3.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: A Link to the Past & Four Swords",
+      "regex": "The Legend of Zelda: A Link to the Past( (&|and) Four Swords)?",
+      "file": "jingles/gba/The Legend of Zelda - A Link the the Past & Four Swords.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: The Minish Cap",
+      "file": "jingles/gba/The Legend of Zelda - The Minish Cap.ogg"
+    },
+    {
+      "game": "WarioWare, Inc.: Mega Microgame$!",
+      "regex": "WarioWare(, Inc.: Mega Microgame($|s)(!)?)?",
+      "file": "jingles/gba/WarioWare, Inc. - Mega Party Game$.ogg"
+    }
+  ],
   "ngc": [
     {
       "game": "Animal Crossing",

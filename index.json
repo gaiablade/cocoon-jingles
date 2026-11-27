@@ -53,6 +53,63 @@
       "file": "jingles/gba/WarioWare, Inc. - Mega Party Game$.ogg"
     }
   ],
+  "nds": [
+    {
+      "game": "Castlevania: Dawn of Sorrow",
+      "file": "jingles/nds/Castlevania - Dawn of Sorrow.ogg"
+    },
+    {
+      "game": "Chrono Trigger",
+      "file": "jingles/nds/Chrono Trigger.ogg"
+    },
+    {
+      "game": "Mario & Luigi: Bowser's Inside Story",
+      "regex": "Mario (&|and) Luigi: Bowser's Inside Story",
+      "file": "jingles/nds/Mario & Luigi - Bowser's Inside Story.ogg"
+    },
+    {
+      "game": "Mario & Luigi: Partners in Time",
+      "regex": "Mario (&|and) Luigi: Partners in Time",
+      "file": "jingles/nds/Mario & Luigi - Partners in Time.ogg"
+    },
+    {
+      "game": "Mario Party DS",
+      "file": "jingles/nds/Mario Party DS.ogg"
+    },
+    {
+      "game": "New Super Mario Bros.",
+      "file": "jingles/nds/New Super Mario Bros.ogg"
+    },
+    {
+      "game": "Picross DS",
+      "file": "jingles/nds/Picross DS.ogg"
+    },
+    {
+      "game": "Pokémon Platinum Version",
+      "regex": "Pok(e|é)mon(:)? Platinum( Version)?",
+      "file": "jingles/nds/Pokémon Platinum Version.ogg"
+    },
+    {
+      "game": "Scribblenauts",
+      "file": "jingles/nds/Scribblenauts.ogg"
+    },
+    {
+      "game": "Super Mario 64 DS",
+      "file": "jingles/nds/Super Mario 64 DS.ogg"
+    },
+    {
+      "game": "Tetris DS",
+      "file": "jingles/nds/Tetris DS.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Phantom Hourglass",
+      "file": "jingles/nds/The Legend of Zelda - Phantom Hourglass.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Spirit Tracks",
+      "file": "jingles/nds/The Legend of Zelda - Spirit Tracks.ogg"
+    }
+  ],
   "ngc": [
     {
       "game": "Animal Crossing",

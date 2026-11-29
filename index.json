@@ -1,5 +1,21 @@
 {
   "name": "Gaiablade's Jingle Pack",
+  "dc": [
+    {
+      "game": "Space Channel 5",
+      "file": "jingles/dc/Space Channel 5.ogg"
+    },
+    {
+      "game": "Puyo Pop Fever",
+      "regex": "Puyo P(uyo|op) Fever",
+      "file": "jingles/dc/Puyo Pop Fever (JP).ogg"
+    },
+    {
+      "game": "Puyo Pop Fever",
+      "regex": "Puyo P(uyo|op) Fever",
+      "file": "jingles/dc/Puyo Pop Fever (US).ogg"
+    }
+  ],
   "gb": [
     {
       "game": "The Legend of Zelda: Link's Awakening",

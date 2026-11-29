@@ -489,6 +489,19 @@
     {
       "game": "Castlevania: Symphony of the Night",
       "file": "jingles/psx/Castlevania - Symphony of the Night.ogg"
+    },
+    {
+      "game": "Final Fantasy VII",
+      "regex": "Final Fantasy (VII|7)",
+      "file": "jingles/psx/Final Fantasy VII.ogg"
+    },
+    {
+      "game": "Metal Gear Solid",
+      "file": "jingles/psx/Metal Gear Solid.ogg"
+    },
+    {
+      "game": "Xenogears",
+      "file": "jingles/psx/Xenogears.ogg"
     }
   ],
   "snes": [

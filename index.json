@@ -8,6 +8,53 @@
   ],
   "gba": [
     {
+      "game": "Advance Wars",
+      "file": "jingles/gba/Advance Wars.ogg"
+    },
+    {
+      "game": "Advance Wars 2: Black Hole Rising",
+      "file": "jingles/gba/Advance Wars 2 - Black Hole Rising.ogg"
+    },
+    {
+      "game": "Banjo-Kazooie: Grunty's Revenge",
+      "file": "jingles/gba/Banjo-Kazooie - Grunty's Revenge.ogg"
+    },
+    {
+      "game": "Boktai: The Sun Is In Your Hands",
+      "regex": "Boktai(: The Sun Is In Your Hands)?",
+      "file": "jingles/gba/Boktai - The Sun Is In Your Hands.ogg"
+    },
+    {
+      "game": "Boktai 2: Solar Boy Django",
+      "regex": "Boktai 2(: Solay Boy Django)?",
+      "file": "jingles/gba/Boktai 2 - Solar Boy Django.ogg"
+    },
+    {
+      "game": "Bomberman Tournament",
+      "file": "jingles/gba/Bomberman Tournament.ogg"
+    },
+    {
+      "game": "Breath of Fire",
+      "file": "jingles/gba/Breath of Fire.ogg"
+    },
+    {
+      "game": "Breath of Fire II",
+      "regex": "Breath of Fire (II|2)",
+      "file": "jingles/gba/Breath of Fire II.ogg"
+    },
+    {
+      "game": "Castlevania: Aria of Sorrow",
+      "file": "jingles/gba/Castlevania - Aria of Sorrow.ogg"
+    },
+    {
+      "game": "Castlevania: Circle of the Moon",
+      "file": "jingles/gba/Castlevania - Circle of the Moon.ogg"
+    },
+    {
+      "game": "Castlevania: Harmony of Dissonance",
+      "file": "jingles/gba/Castlevania - Harmony of Dissonance.ogg"
+    },
+    {
       "game": "Classic NES Series: The Legend of Zelda",
       "file": "jingles/gba/Classic NES Series - The Legend of Zelda.ogg"
     },
@@ -15,6 +62,45 @@
       "game": "Classic NES Series: Zelda II: The Adventure of Link",
       "regex": "Classic NES Series: Zelda (II|2)(: The Adventure of Link)?",
       "file": "jingles/gba/Classic NES Series - Zelda II.ogg"
+    },
+    {
+      "game": "DK: King of Swing",
+      "file": "jingles/gba/DK - King of Swing.ogg"
+    },
+    {
+      "game": "Donkey Kong Country",
+      "file": "jingles/gba/Donkey Kong Country.ogg"
+    },
+    {
+      "game": "Donkey Kong Country 2: Diddy Kong's Quest",
+      "file": "jingles/gba/Donkey Kong Country 2 - Diddy Kong's Quest.ogg"
+    },
+    {
+      "game": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+      "regex": "Donkey Kong Country 3: Dixie Kong's Double Trouble(!)?",
+      "file": "jingles/gba/Donkey Kong Country 3 - Dixie Kong's Double Trouble!.ogg"
+    },
+    {
+      "game": "Drill Dozer",
+      "file": "jingles/gba/Drill Dozer.ogg"
+    },
+    {
+      "game": "F-Zero: GP Legend",
+      "file": "jingles/gba/F-Zero - GP Legend.ogg"
+    },
+    {
+      "game": "F-Zero: Maximum Velocity",
+      "file": "jingles/gba/F-Zero - Maximum Velocity.ogg"
+    },
+    {
+      "game": "Fire Emblem: The Binding Blade",
+      "regex": "Fire Emblem: The (Binding Blade|Sealed Sword|F(uu|ū)in no Tsurugi|封印の剣)",
+      "file": "jingles/gba/Fire Emblem - The Binding Blade.ogg"
+    },
+    {
+      "game": "Fire Emblem: The Blazing Blade",
+      "regex": "Fire Emblem(: The Blazing Blade)?",
+      "file": "jingles/gba/Fire Emblem - The Blazing Blade.ogg"
     },
     {
       "game": "Fire Emblem: The Sacred Stones",
@@ -29,6 +115,23 @@
       "game": "Golden Sun: The Lost Age",
       "regex": "Golden Sun((: The Lost Age)|( 2))",
       "file": "jingles/gba/Golden Sun - The Lost Age.ogg"
+    },
+    {
+      "game": "Harvest Moon: Friends of Mineral Town",
+      "file": "jingles/gba/Harvest Moon - Friends of Mineral Town.ogg"
+    },
+    {
+      "game": "Kirby & The Amazing Mirror",
+      "regex": "Kirby (&|and) The Amazing Mirror",
+      "file": "jingles/gba/Kirby & The Amazing Mirror.ogg"
+    },
+    {
+      "game": "Kirby: Nightmare in Dreamland",
+      "file": "jingles/gba/Kirby - Nightmare in Dream Land.ogg"
+    },
+    {
+      "game": "Kuru Kuru Kururin",
+      "file": "jingles/gba/Kuru Kuru Kururin.ogg"
     },
     {
       "game": "Mario Party Advance",

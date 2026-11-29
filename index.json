@@ -134,8 +134,91 @@
       "file": "jingles/gba/Kuru Kuru Kururin.ogg"
     },
     {
+      "game": "Mario & Luigi: Superstar Saga",
+      "regex": "Mario (&|and) Luigi: Superstar Saga",
+      "file": "jingles/gba/Mario & Luigi - Superstar Saga.ogg"
+    },
+    {
+      "game": "Mario Golf: Advance Tour",
+      "file": "jingles/gba/Mario Golf - Advance Tour.ogg"
+    },
+    {
+      "game": "Mario Kart: Super Circuit",
+      "file": "jingles/gba/Mario Kart - Super Circuit.ogg"
+    },
+    {
       "game": "Mario Party Advance",
       "file": "jingles/gba/Mario Party Advance.ogg"
+    },
+    {
+      "game": "Mario Pinball Land",
+      "file": "jingles/gba/Mario Pinball Land.ogg"
+    },
+    {
+      "game": "Mario Tennis: Power Tour",
+      "file": "jingles/gba/Mario Tennis - Power Tour.ogg"
+    },
+    {
+      "game": "Mario vs. Donkey Kong",
+      "file": "jingles/gba/Mario vs. Donkey Kong.ogg"
+    },
+    {
+      "game": "Metroid Fusion",
+      "file": "jingles/gba/Metroid Fusion.ogg"
+    },
+    {
+      "game": "Metroid: Zero Mission",
+      "file": "jingles/gba/Metroid Zero Mission.ogg"
+    },
+    {
+      "game": "Pokémon Emerald Version",
+      "regex": "Pok(e|é)mon:? Emerald( Version)?",
+      "file": "jingles/gba/Pokémon Emerald Version.ogg"
+    },
+    {
+      "game": "Pokémon FireRed Version",
+      "regex": "Pok(e|é)mon:? FireRed( Version)?",
+      "file": "jingles/gba/Pokémon Generation 1 Remakes.ogg"
+    },
+    {
+      "game": "Pokémon LeafGreen Version",
+      "regex": "Pok(e|é)mon:? LeafGreen( Version)?",
+      "file": "jingles/gba/Pokémon Generation 1 Remakes.ogg"
+    },
+    {
+      "game": "Pokémon Ruby Version",
+      "regex": "Pok(e|é)mon:? Ruby( Version)?",
+      "file": "jingles/gba/Pokémon Ruby Version.ogg"
+    },
+    {
+      "game": "Pokémon Sapphire Version",
+      "regex": "Pok(e|é)mon:? Sapphire( Version)?",
+      "file": "jingles/gba/Pokémon Sapphire Version.ogg"
+    },
+    {
+      "game": "Rhythm Heaven: Silver",
+      "regex": "Rhythm (Tengoku|Heaven(: Silver)?)",
+      "file": "jingles/gba/Rhythm Heaven.ogg"
+    },
+    {
+      "game": "Sonic Advance",
+      "file": "jingles/gba/Sonic Advance.ogg"
+    },
+    {
+      "game": "Sonic Advance 2",
+      "file": "jingles/gba/Sonic Advance 2.ogg"
+    },
+    {
+      "game": "Sonic Advance 3",
+      "file": "jingles/gba/Sonic Advance 3.ogg"
+    },
+    {
+      "game": "Sonic Battle",
+      "file": "jingles/gba/Sonic Battle.ogg"
+    },
+    {
+      "game": "Sonic Pinball Party",
+      "file": "jingles/gba/Sonic Pinball Party.ogg"
     },
     {
       "game": "Super Mario Advance",
@@ -143,9 +226,22 @@
       "file": "jingles/gba/Super Mario Advance.ogg"
     },
     {
+      "game": "Super Mario Advance 2: Super Mario World",
+      "regex": "Super Mario Advance 2(: Super Mario World)?",
+      "file": "jingles/gba/Super Mario Advance 2 - Super Mario World.ogg"
+    },
+    {
       "game": "Super Mario Advance 4: Super Mario Bros. 3",
       "regex": "Super Mario Advance 4(: Super Mario Bros. 3)?",
       "file": "jingles/gba/Super Mario Advance 4 - Super Mario Bros 3.ogg"
+    },
+    {
+      "game": "Sword of Mana",
+      "file": "jingles/gba/Sword of Mana.ogg"
+    },
+    {
+      "game": "Tetris Worlds",
+      "file": "jingles/gba/Tetris Worlds.ogg"
     },
     {
       "game": "The Legend of Zelda: A Link to the Past & Four Swords",
@@ -157,9 +253,23 @@
       "file": "jingles/gba/The Legend of Zelda - The Minish Cap.ogg"
     },
     {
+      "game": "Wario Land 4",
+      "file": "jingles/gba/Wario Land 4.ogg"
+    },
+    {
       "game": "WarioWare, Inc.: Mega Microgame$!",
       "regex": "WarioWare(, Inc.: Mega Microgame($|s)(!)?)?",
       "file": "jingles/gba/WarioWare, Inc. - Mega Party Game$.ogg"
+    },
+    {
+      "game": "WarioWare: Twisted!",
+      "regex": "WarioWare: Twisted!?",
+      "file": "jingles/gba/WarioWare - Twisted!.ogg"
+    },
+    {
+      "game": "Yoshi's Island: Super Mario Advance 3",
+      "regex": "Yoshi's Island(: Super Mario Advance 3)?",
+      "file": "jingles/gba/Yoshi's Island - Super Mario Advance 3.ogg"
     }
   ],
   "gbc": [

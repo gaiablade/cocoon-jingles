@@ -1,5 +1,11 @@
 {
   "name": "Gaiablade's Jingle Pack",
+  "gb": [
+    {
+      "game": "The Legend of Zelda: Link's Awakening",
+      "file": "jingles/gb/The Legend of Zelda - Link's Awakening.ogg"
+    }
+  ],
   "gba": [
     {
       "game": "Classic NES Series: The Legend of Zelda",
@@ -51,6 +57,38 @@
       "game": "WarioWare, Inc.: Mega Microgame$!",
       "regex": "WarioWare(, Inc.: Mega Microgame($|s)(!)?)?",
       "file": "jingles/gba/WarioWare, Inc. - Mega Party Game$.ogg"
+    }
+  ],
+  "gbc": [
+    {
+      "game": "The Legend of Zelda: Oracle of Ages",
+      "file": "jingles/gbc/The Legend of Zelda - Oracle of Ages.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Oracle of Seasons",
+      "file": "jingles/gbc/The Legend of Zelda - Oracle of Seasons.ogg"
+    }
+  ],
+  "n64": [
+    {
+      "game": "Mario Kart 64",
+      "file": "jingles/n64/Mario Kart 64.ogg"
+    },
+    {
+      "game": "Paper Mario",
+      "file": "jingles/n64/Paper Mario.ogg"
+    },
+    {
+      "game": "Super Smash Bros.",
+      "file": "jingles/n64/Super Smash Bros.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Majora's Mask",
+      "file": "jingles/n64/The Legend of Zelda - Majora's Mask.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "file": "jingles/n64/The Legend of Zelda - Ocarina of Time.ogg"
     }
   ],
   "nds": [
@@ -154,6 +192,44 @@
     {
       "game": "The Legend of Zelda: Twilight Princess",
       "file": "jingles/ngc/The Legend of Zelda - Twilight Princess.ogg"
+    }
+  ],
+  "ps2": [
+    {
+      "game": "Pac-Man World 2",
+      "file": "jingles/ps2/Pac-Man World 2.ogg"
+    }
+  ],
+  "psx": [
+    {
+      "game": "Castlevania: Symphony of the Night",
+      "file": "jingles/psx/Castlevania - Symphony of the Night.ogg"
+    }
+  ],
+  "snes": [
+    {
+      "game": "The Legend of Zelda: A Link to the Past",
+      "file": "jingles/snes/The Legend of Zelda - A Link the the Past.ogg"
+    }
+  ],
+  "windows": [
+    {
+      "game": "Fields of Mistria",
+      "file": "jingles/windows/Fields of Mistria.ogg"
+    },
+    {
+      "game": "Recettear: An Item Shop's Tale",
+      "regex": "Recettear(: An Item Shop(')?s Tale)?",
+      "file": "jingles/windows/Recettear - An Item Shop's Tale.ogg"
+    },
+    {
+      "game": "Stardew Valley",
+      "file": "jingles/windows/Stardew Valley.ogg"
+    },
+    {
+      "game": "The Legend of Heroes: Trails of Cold Steel",
+      "regex": "(The Legend of Heroes: )?Trails of (Cold Steel|Coldsteel)",
+      "file": "jingles/windows/The Legend of Heroes - Trails of Cold Steel.ogg"
     }
   ]
 }

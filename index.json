@@ -455,12 +455,79 @@
       "file": "jingles/ngc/Animal Crossing.ogg"
     },
     {
+      "game": "Chibi-Robo!",
+      "regex": "Chibi-Robo!?",
+      "file": "jingles/ngc/Chibi-Robo!.ogg"
+    },
+    {
+      "game": "Dance Dance Revolution: Mario Mix",
+      "file": "jingles/ngc/Dance Dance Revolution - Mario Mix.ogg"
+    },
+    {
+      "game": "Disney's Magical Mirror Starring Mickey Mouse",
+      "file": "jingles/ngc/Disney's Magical Mirror Starring Mickey Mouse.ogg"
+    },
+    {
+      "game": "Donkey Kong: Jungle Beat",
+      "regex": "Donkey Kong:? Jungle Beat",
+      "file": "jingles/ngc/Donkey Kong Jungle Beat.ogg"
+    },
+    {
+      "game": "Donkey Konga",
+      "file": "jingles/ngc/Donkey Konga.ogg"
+    },
+    {
+      "game": "Donkey Konga 2",
+      "file": "jingles/ngc/Donkey Konga 2.ogg"
+    },
+    {
+      "game": "Fire Emblem: Path of Radiance",
+      "file": "jingles/ngc/Fire Emblem - Path of Radiance.ogg"
+    },
+    {
+      "game": "Harvest Moon: A Wonderful Life",
+      "file": "jingles/ngc/Harvest Moon - A Wonderful Life.ogg"
+    },
+    {
+      "game": "Harvest Moon: Another Wonderful Life",
+      "file": "jingles/ngc/Harvest Moon - Another Wonderful Life.ogg"
+    },
+    {
+      "game": "Kirby Air Ride",
+      "file": "jingles/ngc/Kirby Air Ride.ogg"
+    },
+    {
       "game": "LEGO Star Wars: The Video Game",
       "file": "jingles/ngc/Lego Star Wars - The Video Game.ogg"
     },
     {
       "game": "Luigi's Mansion",
       "file": "jingles/ngc/Luigi's Mansion.ogg"
+    },
+    {
+      "game": "Mario Golf: Toadstool Tour",
+      "file": "jingles/ngc/Mario Golf - Toadstool Tour.ogg"
+    },
+    {
+      "game": "Mario Kart: Double Dash!!",
+      "regex": "Mario Kart: Double Dash!?!?",
+      "file": "jingles/ngc/Mario Kart - Double Dash!!.ogg"
+    },
+    {
+      "game": "Mario Party 4",
+      "file": "jingles/ngc/Mario Party 4.ogg"
+    },
+    {
+      "game": "Mario Party 5",
+      "file": "jingles/ngc/Mario Party 5.ogg"
+    },
+    {
+      "game": "Mario Party 6",
+      "file": "jingles/ngc/Mario Party 6.ogg"
+    },
+    {
+      "game": "Mario Party 7",
+      "file": "jingles/ngc/Mario Party 7.ogg"
     },
     {
       "game": "Pac-Man World 2",

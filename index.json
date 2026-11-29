@@ -284,12 +284,80 @@
   ],
   "n64": [
     {
+      "game": "Banjo-Kazooie",
+      "file": "jingles/n64/Banjo-Kazooie.ogg"
+    },
+    {
+      "game": "Banjo-Tooie",
+      "file": "jingles/n64/Banjo-Tooie.ogg"
+    },
+    {
+      "game": "Bomberman 64",
+      "file": "jingles/n64/Bomberman 64.ogg"
+    },
+    {
+      "game": "Diddy Kong Racing",
+      "file": "jingles/n64/Diddy Kong Racing.ogg"
+    },
+    {
+      "game": "Donkey Kong 64",
+      "file": "jingles/n64/Donkey Kong 64.ogg"
+    },
+    {
+      "game": "Dr. Mario 64",
+      "file": "jingles/n64/Dr. Mario 64.ogg"
+    },
+    {
+      "game": "Exitebike 64",
+      "file": "jingles/n64/Exitebike 64.ogg"
+    },
+    {
+      "game": "F-Zero X",
+      "file": "jingles/n64/F-Zero X.ogg"
+    },
+    {
+      "game": "Glover",
+      "file": "jingles/n64/Glover.ogg"
+    },
+    {
+      "game": "Harvest Moon 64",
+      "file": "jingles/n64/Harvest Moon 64.ogg"
+    },
+    {
+      "game": "Kirby 64: The Crystal Shards",
+      "file": "jingles/n64/Kirby 64 - The Crystal Shards.ogg"
+    },
+    {
+      "game": "Mario Golf",
+      "file": "jingles/n64/Mario Golf.ogg"
+    },
+    {
       "game": "Mario Kart 64",
       "file": "jingles/n64/Mario Kart 64.ogg"
     },
     {
+      "game": "Mario Party",
+      "file": "jingles/n64/Mario Party.ogg"
+    },
+    {
+      "game": "Mario Party 2",
+      "file": "jingles/n64/Mario Party 2.ogg"
+    },
+    {
+      "game": "Mario Party 3",
+      "file": "jingles/n64/Mario Party 3.ogg"
+    },
+    {
+      "game": "Mario Tennis",
+      "file": "jingles/n64/Mario Tennis.ogg"
+    },
+    {
       "game": "Paper Mario",
       "file": "jingles/n64/Paper Mario.ogg"
+    },
+    {
+      "name": "Super Mario 64",
+      "file": "jingles/n64/Super Mario 64.ogg"
     },
     {
       "game": "Super Smash Bros.",
@@ -302,6 +370,10 @@
     {
       "game": "The Legend of Zelda: Ocarina of Time",
       "file": "jingles/n64/The Legend of Zelda - Ocarina of Time.ogg"
+    },
+    {
+      "game": "Yoshi's Story",
+      "file": "jingles/n64/Yoshi's Story.ogg"
     }
   ],
   "nds": [

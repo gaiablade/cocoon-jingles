@@ -530,6 +530,31 @@
       "file": "jingles/ngc/Mario Party 7.ogg"
     },
     {
+      "game": "Mario Power Tennis",
+      "file": "jingles/ngc/Mario Power Tennis.ogg"
+    },
+    {
+      "game": "Mario Superstar Baseball",
+      "file": "jingles/ngc/Mario Superstar Baseball.ogg"
+    },
+    {
+      "game": "Metroid Prime",
+      "file": "jingles/ngc/Metroid Prime.ogg"
+    },
+    {
+      "game": "Metroid Prime 2: Echoes",
+      "file": "jingles/ngc/Metroid Prime 2 - Echoes.ogg"
+    },
+    {
+      "game": "Namco Museum",
+      "file": "jingles/ngc/Namco Museum.ogg"
+    },
+    {
+      "game": "Pac-Man Vs.",
+      "regex": "Pac-Man Vs\\.?",
+      "file": "jingles/ngc/Pac-Man Vs.ogg"
+    },
+    {
       "game": "Pac-Man World 2",
       "file": "jingles/ngc/Pac-Man World 2.ogg"
     },
@@ -546,8 +571,46 @@
       "file": "jingles/ngc/Pikmin 2.ogg"
     },
     {
+      "game": "Puyo Pop Fever",
+      "regex": "Puyo P(uyo|op) Fever",
+      "file": "jingles/ngc/Puyo Pop Fever (JP).ogg"
+    },
+    {
+      "game": "Puyo Pop Fever",
+      "regex": "Puyo P(uyo|op) Fever",
+      "file": "jingles/ngc/Puyo Pop Fever (US).ogg"
+    },
+    {
+      "game": "Ribbit King",
+      "file": "jingles/ngc/Ribbit King.ogg"
+    },
+    {
+      "game": "Scooby-Doo! Night of 100 Frights",
+      "file": "jingles/ngc/Scooby-Doo! Night of 100 Frights.ogg"
+    },
+    {
+      "game": "Shrek 2",
+      "file": "jingles/ngc/Shrek 2.ogg"
+    },
+    {
+      "game": "Sonic Adventure 2: Battle",
+      "file": "jingles/ngc/Sonic Adventure 2 - Battle.ogg"
+    },
+    {
+      "game": "Sonic Mega Collection",
+      "file": "jingles/ngc/Sonic Mega Collection.ogg"
+    },
+    {
+      "game": "Sonic Riders",
+      "file": "jingles/ngc/Sonic Riders.ogg"
+    },
+    {
       "game": "Super Mario Sunshine",
       "file": "jingles/ngc/Super Mario Sunshine.ogg"
+    },
+    {
+      "game": "Super Smash Bros. Melee",
+      "file": "jingles/ngc/Super Smash Bros. Melee.ogg"
     },
     {
       "game": "The Legend of Zelda: Four Swords Adventures",
@@ -560,6 +623,10 @@
     {
       "game": "The Legend of Zelda: Twilight Princess",
       "file": "jingles/ngc/The Legend of Zelda - Twilight Princess.ogg"
+    },
+    {
+      "game": "Wario World",
+      "file": "jingles/ngc/Wario World.ogg"
     }
   ],
   "ps2": [

@@ -660,6 +660,30 @@
       "file": "jingles/snes/The Legend of Zelda - A Link the the Past.ogg"
     }
   ],
+  "wii": [
+    {
+      "game": "Animal Crossing: City Folk",
+      "file": "jingles/wii/Animal Crossing - City Folk.ogg"
+    },
+    {
+      "game": "Fire Emblem: Radiant Dawn",
+      "file": "jingles/wii/Fire Emblem Radiant Dawn.ogg"
+    }
+  ],
+  "wiiu": [
+    {
+      "game": "Pikmin 3",
+      "file": "jingles/wiiu/Pikmin 3.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Breath of the Wild",
+      "file": "jingles/wiiu/The Legend of Zelda Breath of the Wild.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: The Wind Waker HD",
+      "file": "jingles/wiiu/The Legend of Zelda - The Wind Waker HD.ogg"
+    }
+  ],
   "windows": [
     {
       "game": "Fields of Mistria",

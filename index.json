@@ -668,6 +668,26 @@
     {
       "game": "Fire Emblem: Radiant Dawn",
       "file": "jingles/wii/Fire Emblem Radiant Dawn.ogg"
+    },
+    {
+      "game": "Kirby's Epic Yarn",
+      "file": "jingles/wii/Kirby's Epic Yarn.ogg"
+    },
+    {
+      "game": "LEGO Star Wars: The Complete Saga",
+      "file": "jingles/wii/LEGO Star Wars - The Complete Saga.ogg"
+    },
+    {
+      "game": "Link's Crossbow Training",
+      "file": "jingles/wii/Link's Crossbow Training.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Skyward Sword",
+      "file": "jingles/wii/The Legend of Zelda - Skyward Sword.ogg"
+    },
+    {
+      "game": "The Legend of Zelda: Twilight Princess",
+      "file": "jingles/wii/The Legend of Zelda - Twilight Princess.ogg"
     }
   ],
   "wiiu": [

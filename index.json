@@ -635,6 +635,28 @@
       "file": "jingles/ps2/Pac-Man World 2.ogg"
     }
   ],
+  "psp": [
+    {
+      "game": "The Legend of Heroes: Trails in the Sky",
+      "regex": "(The Legend of Heroes(:| -)? )?Trails in the Sky( FC)?",
+      "file": "jingles/psp/The Legend of Heroes - Trails in the Sky.ogg"
+    },
+    {
+      "game": "The Legend of Heroes: Trails in the Sky SC",
+      "regex": "(The Legend of Heroes(:| -)? )?Trails in the Sky SC",
+      "file": "jingles/psp/The Legend of Heroes - Trails in the Sky SC.ogg"
+    },
+    {
+      "game": "The Legend of Heroes: Trails in the Sky the 3rd",
+      "regex": "(The Legend of Heroes(:| -)? )?Trails in the Sky the (3|Thi)rd",
+      "file": "jingles/psp/The Legend of Heroes - Trails in the Sky the 3rd.ogg"
+    },
+    {
+      "game": "Ys I & II Chronicles",
+      "regex": "Ys:? (I|1) (&|and) (II|2) Chronicles",
+      "file": "jingles/psp/Ys I & II Chronicles.ogg"
+    }
+  ],
   "psx": [
     {
       "game": "Castlevania: Symphony of the Night",

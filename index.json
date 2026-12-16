@@ -631,6 +631,22 @@
   ],
   "ps2": [
     {
+      "game": "Grandia II",
+      "file": "jingles/ps2/Grandia II.ogg"
+    },
+    {
+      "game": "LEGO Indiana Jones: The Original Adventures",
+      "file": "jingles/ps2/LEGO Indiana Jones - The Original Adventures.ogg"
+    },
+    {
+      "game": "LEGO Star Wars II: The Original Trilogy",
+      "file": "jingles/ps2/LEGO Star Wars II - The Original Trilogy.ogg"
+    },
+    {
+      "game": "LEGO Star Wars: The Video Game",
+      "file": "jingles/ps2/LEGO Star Wars - The Video Game.ogg"
+    },
+    {
       "game": "Pac-Man World 2",
       "file": "jingles/ps2/Pac-Man World 2.ogg"
     }

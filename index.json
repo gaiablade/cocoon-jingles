@@ -649,6 +649,11 @@
     {
       "game": "Pac-Man World 2",
       "file": "jingles/ps2/Pac-Man World 2.ogg"
+    },
+    {
+      "game": "Ys VI: The Ark of Napishtim",
+      "regex": "Ys (VI|6)(:? (The)? Ark of Napishtim)?",
+      "file": "jingles/ps2/Ys VI - The Ark of Napishtim.ogg"
     }
   ],
   "psp": [
